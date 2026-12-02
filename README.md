@@ -64,6 +64,10 @@ For this class I did:
 2. Find resources for my character sprite and animation.
 3. setup characters using the spine app.
 
+## W10
+
+Since I already finished all the mechanic for the game including sound tracks and etc. So for this class I updated my character model and coded a better movement system.
+
 ## Open-Source Assets
 
 * Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727
